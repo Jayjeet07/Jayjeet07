@@ -1,0 +1,1 @@
+{"name":"raah-27dec-reel","private":true,"type":"module","scripts":{"stills":"node render.mjs stills","render":"node render.mjs video"},"dependencies":{"@fontsource/hanken-grotesk":"^6.0.0","@fontsource/marcellus":"^6.0.0","three":"^0.170.0"}}
